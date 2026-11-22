@@ -18,5 +18,24 @@
     "registrationUrl": "https://luma.com/4tk35zui",
     "recordingUrl": "https://youtu.be/2RBroDYyHSo",
     "slidesUrl": null
+  },
+  {
+    "id": "luma-evt-VoxAyMx9d6jjAnI",
+    "title": "Personalized On-Device AI for Mobile: Build, Train & Run with Transfer Learning",
+    "kind": "Technical Session",
+    "startsAt": "2026-11-20T14:00:00.000Z",
+    "durationMinutes": 60,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar",
+      "Selen Demir"
+    ],
+    "description": "",
+    "topics": [
+      "AI-assisted engineering"
+    ],
+    "registrationUrl": "https://luma.com/ppwizypk",
+    "recordingUrl": null,
+    "slidesUrl": null
   }
 ]

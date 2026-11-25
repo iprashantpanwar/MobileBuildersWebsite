@@ -1,22 +1,5 @@
 [
   {
-    "id": "luma-evt-VoxAyMx9d6jjAnI",
-    "title": "Personalized On-Device AI for Mobile: Build, Train & Run with Transfer Learning",
-    "kind": "Technical Session",
-    "startsAt": "2026-11-20T14:00:00.000Z",
-    "durationMinutes": 60,
-    "speakers": [],
-    "hostedBy": [
-      "Prashant Panwar",
-      "Selen Demir"
-    ],
-    "description": "",
-    "topics": [
-      "AI-assisted engineering"
-    ],
-    "registrationUrl": "https://luma.com/ppwizypk"
-  },
-  {
     "id": "luma-evt-r0LKAO4Jjo2v6ng",
     "title": "Building API Integrations in Jetpack Compose",
     "kind": "Technical Session",
@@ -56,7 +39,8 @@
     "durationMinutes": 90,
     "speakers": [],
     "hostedBy": [
-      "Prashant Panwar"
+      "Prashant Panwar",
+      "Selen Demir"
     ],
     "description": "",
     "topics": [],

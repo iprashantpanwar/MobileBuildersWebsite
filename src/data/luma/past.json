@@ -37,5 +37,23 @@
     "registrationUrl": "https://luma.com/ppwizypk",
     "recordingUrl": null,
     "slidesUrl": null
+  },
+  {
+    "id": "luma-evt-r0LKAO4Jjo2v6ng",
+    "title": "Building API Integrations in Jetpack Compose",
+    "kind": "Technical Session",
+    "startsAt": "2026-11-27T16:00:00.000Z",
+    "durationMinutes": 60,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar"
+    ],
+    "description": "",
+    "topics": [
+      "Jetpack Compose"
+    ],
+    "registrationUrl": "https://luma.com/llq5dhdj",
+    "recordingUrl": null,
+    "slidesUrl": null
   }
 ]

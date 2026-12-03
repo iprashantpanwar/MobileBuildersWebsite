@@ -1,21 +1,5 @@
 [
   {
-    "id": "luma-evt-r0LKAO4Jjo2v6ng",
-    "title": "Building API Integrations in Jetpack Compose",
-    "kind": "Technical Session",
-    "startsAt": "2026-11-27T16:00:00.000Z",
-    "durationMinutes": 60,
-    "speakers": [],
-    "hostedBy": [
-      "Prashant Panwar"
-    ],
-    "description": "",
-    "topics": [
-      "Jetpack Compose"
-    ],
-    "registrationUrl": "https://luma.com/llq5dhdj"
-  },
-  {
     "id": "luma-evt-riFjwipwhaKftsR",
     "title": "Modularization with CLEAN architecture in mobile engineer",
     "kind": "Technical Session",
@@ -33,10 +17,10 @@
   },
   {
     "id": "luma-evt-i1bRgDjqWUVyVkU",
-    "title": "Builders Connect",
-    "kind": "Community Event",
+    "title": "Mobile Builders Hub X Lovable: Build Your Best Year",
+    "kind": "Technical Session",
     "startsAt": "2026-12-18T16:00:00.000Z",
-    "durationMinutes": 90,
+    "durationMinutes": 120,
     "speakers": [],
     "hostedBy": [
       "Prashant Panwar",

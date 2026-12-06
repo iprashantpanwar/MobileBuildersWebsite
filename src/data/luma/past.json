@@ -55,5 +55,24 @@
     "registrationUrl": "https://luma.com/llq5dhdj",
     "recordingUrl": null,
     "slidesUrl": null
+  },
+  {
+    "id": "luma-evt-riFjwipwhaKftsR",
+    "title": "Modularization with CLEAN architecture in mobile engineer",
+    "kind": "Technical Session",
+    "startsAt": "2026-12-04T16:00:00.000Z",
+    "durationMinutes": 60,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar",
+      "Selen Demir"
+    ],
+    "description": "",
+    "topics": [
+      "Architecture"
+    ],
+    "registrationUrl": "https://luma.com/403z5oa2",
+    "recordingUrl": null,
+    "slidesUrl": null
   }
 ]

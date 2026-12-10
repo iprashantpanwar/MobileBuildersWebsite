@@ -1,21 +1,5 @@
 [
   {
-    "id": "luma-evt-riFjwipwhaKftsR",
-    "title": "Modularization with CLEAN architecture in mobile engineer",
-    "kind": "Technical Session",
-    "startsAt": "2026-12-04T16:00:00.000Z",
-    "durationMinutes": 60,
-    "speakers": [],
-    "hostedBy": [
-      "Prashant Panwar"
-    ],
-    "description": "",
-    "topics": [
-      "Architecture"
-    ],
-    "registrationUrl": "https://luma.com/403z5oa2"
-  },
-  {
     "id": "luma-evt-i1bRgDjqWUVyVkU",
     "title": "Mobile Builders Hub X Lovable: Build Your Best Year",
     "kind": "Technical Session",
@@ -29,6 +13,53 @@
     "description": "",
     "topics": [],
     "registrationUrl": "https://luma.com/d4us9a5d"
+  },
+  {
+    "id": "luma-evt-649qPUfHXh33Awf",
+    "title": "RemoteCompose: From Static SDUI to 60fps Animations Over the Wire",
+    "kind": "Technical Session",
+    "startsAt": "2027-01-08T15:00:00.000Z",
+    "durationMinutes": 60,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar"
+    ],
+    "description": "",
+    "topics": [
+      "Jetpack Compose"
+    ],
+    "registrationUrl": "https://luma.com/7q5mykbz"
+  },
+  {
+    "id": "luma-evt-JesgU3x3kndoIBL",
+    "title": "Builders Connect",
+    "kind": "Community Event",
+    "startsAt": "2027-02-05T16:00:00.000Z",
+    "durationMinutes": 90,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar"
+    ],
+    "description": "",
+    "topics": [],
+    "registrationUrl": "https://luma.com/o5rcmspw"
+  },
+  {
+    "id": "luma-evt-f0ewPKay7SxAGmt",
+    "title": "From Concept to Code: Building an Android Learning App with Compose",
+    "kind": "Technical Session",
+    "startsAt": "2027-02-26T16:00:00.000Z",
+    "durationMinutes": 60,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar"
+    ],
+    "description": "",
+    "topics": [
+      "Jetpack Compose",
+      "Android"
+    ],
+    "registrationUrl": "https://luma.com/p632vas0"
   },
   {
     "id": "luma-evt-dJW4sxKDQsClOSA",

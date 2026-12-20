@@ -74,5 +74,22 @@
     "registrationUrl": "https://luma.com/403z5oa2",
     "recordingUrl": null,
     "slidesUrl": null
+  },
+  {
+    "id": "luma-evt-i1bRgDjqWUVyVkU",
+    "title": "Mobile Builders Hub X Lovable: Build Your Best Year",
+    "kind": "Technical Session",
+    "startsAt": "2026-12-18T16:00:00.000Z",
+    "durationMinutes": 120,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar",
+      "Selen Demir"
+    ],
+    "description": "",
+    "topics": [],
+    "registrationUrl": "https://luma.com/d4us9a5d",
+    "recordingUrl": null,
+    "slidesUrl": null
   }
 ]

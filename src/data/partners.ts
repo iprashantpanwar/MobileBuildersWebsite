@@ -41,4 +41,11 @@ export const PARTNERS: Partner[] = [
     onColor: "#14231f",
     icon: { src: "partners/packt.jpg", width: 256, height: 256, kind: "tile" },
   },
+  {
+    name: "Lovable",
+    url: "https://lovable.dev",
+    gradient: ["#ff8af5", "#7b98ff"],
+    onColor: "#14231f",
+    icon: { src: "partners/lovable.svg", width: 180, height: 180, kind: "mark" },
+  },
 ];

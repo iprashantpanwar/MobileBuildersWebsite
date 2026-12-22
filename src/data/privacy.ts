@@ -2,7 +2,7 @@
  * The privacy policy, kept as data so it reads as one document. Every statement here has to
  * stay true: if a form, service or tracking is added to the site, update this first.
  */
-export const PRIVACY_UPDATED = "11 November 2026";
+export const PRIVACY_UPDATED = "22 December 2026";
 
 export const PRIVACY_POLICIES = {
   github: "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",

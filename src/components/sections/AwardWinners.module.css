@@ -1,0 +1,317 @@
+/* A celebration, so it keeps its own bright palette in both themes. */
+.panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(2.5rem, 1.5rem + 4vw, 5rem) clamp(1rem, 0.25rem + 3vw, 3rem) clamp(1rem, 0.25rem + 3vw, 3rem);
+  border-radius: var(--r-xl);
+  background: radial-gradient(circle at 50% 0%, #3b7a5e 0%, #234c3b 38%, #142d24 100%);
+  color: #f5f4ed;
+}
+
+.rays,
+.confetti {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.rays {
+  background: repeating-conic-gradient(from 0deg at 50% 12rem, rgba(199, 243, 107, 0.09) 0deg 6deg, transparent 6deg 18deg);
+  mask-image: radial-gradient(circle at 50% 12rem, #000, transparent 46rem);
+}
+
+.confetti span {
+  position: absolute;
+  top: calc(var(--y) * 4px);
+  width: 8px;
+  height: 18px;
+  border-radius: 2px;
+  rotate: var(--turn);
+}
+.confetti .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.confetti .low {
+  display: none;
+}
+/* Bursts from the middle once, when the panel scrolls into view, then stays put. */
+.confetti:global(.is-visible) span {
+  animation: burst 1100ms var(--ease-out) var(--delay) backwards;
+}
+@keyframes burst {
+  from {
+    opacity: 0;
+    transform: translate(var(--from-x), 12rem) rotate(-300deg) scale(0.2);
+  }
+}
+
+.header {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-4);
+  text-align: center;
+}
+.kicker {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid rgba(199, 243, 107, 0.45);
+  border-radius: var(--r-pill);
+  background: #1c3d30;
+  color: #c7f36b;
+}
+.title {
+  font-size: clamp(2.75rem, 1.6rem + 5vw, 5.5rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+.title span {
+  color: #c7f36b;
+}
+.summary {
+  max-width: 38rem;
+  color: #dbe5da;
+  text-wrap: balance;
+}
+
+/* Every award counts the same: equal columns and equal rows. Each card spans two tracks,
+   so the short last row of the five can sit centred. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: var(--s-3);
+  margin-top: var(--s-7);
+}
+.grid > li {
+  grid-column: span 2;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-5);
+  height: 100%;
+  padding: var(--s-5) var(--s-3);
+  border-radius: var(--r-lg);
+  background: linear-gradient(155deg, var(--from), var(--to));
+  color: #14231f;
+  text-align: center;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 24px 40px -24px rgba(0, 0, 0, 0.7);
+  transition:
+    transform 450ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow var(--t-med) ease;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 32px 48px -20px rgba(0, 0, 0, 0.75);
+}
+.lime {
+  --from: #e6f9bf;
+  --to: #b4e852;
+}
+.sage {
+  --from: #eef4e9;
+  --to: #b3cfa4;
+}
+.lavender {
+  --from: #efedff;
+  --to: #b9b1ff;
+}
+.peach {
+  --from: #ffe8db;
+  --to: #f7ab86;
+}
+.mint {
+  --from: #dcf8ec;
+  --to: #7fd8b5;
+}
+
+/* The photo, its laurels, the category emblem and the ribbon. */
+.medal {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: min(100%, 13rem);
+  aspect-ratio: 1;
+}
+li:global(.is-visible) .medal {
+  animation: pop 800ms cubic-bezier(0.34, 1.56, 0.64, 1) var(--reveal-delay, 0ms) backwards;
+}
+@keyframes pop {
+  from {
+    transform: scale(0.6) rotate(-8deg);
+  }
+}
+.laurel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: #2d6b4f;
+}
+.stem {
+  fill: none;
+  stroke: #2d6b4f;
+  stroke-width: 2;
+}
+.photo {
+  width: 74%;
+  height: 74%;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 12px 24px -10px rgba(20, 35, 31, 0.55);
+}
+.emblem {
+  position: absolute;
+  top: 6%;
+  right: 6%;
+  width: 27%;
+  height: 27%;
+  padding: 4%;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: var(--badge, #ffffff);
+}
+/* These two emblems are drawn for a dark ground. */
+.lime .emblem,
+.mint .emblem {
+  --badge: #234c3b;
+}
+.ribbon {
+  position: absolute;
+  bottom: 3%;
+  padding: 0.35em 1.1em;
+  border-radius: 4px;
+  background: linear-gradient(#2f7355, #17352a);
+  color: #c7f36b;
+  font-size: 0.625rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-indent: 0.2em;
+  text-transform: uppercase;
+}
+.ribbon::before,
+.ribbon::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 32%;
+  width: 1.5em;
+  height: 100%;
+  background: #2d6b4f;
+}
+.ribbon::before {
+  right: calc(100% - 0.5em);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 35% 50%);
+}
+.ribbon::after {
+  left: calc(100% - 0.5em);
+  clip-path: polygon(0 0, 100% 0, 65% 50%, 100% 100%, 0 100%);
+}
+
+.body {
+  display: grid;
+  gap: var(--s-2);
+}
+.category {
+  color: #1c3d30;
+}
+.name {
+  font-size: clamp(1.1875rem, 1rem + 0.8vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.role {
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+  color: #2c3a35;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: auto;
+  color: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-decoration: none;
+}
+/* The LinkedIn link covers the card, so the whole card is the click target. */
+.link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-lg);
+}
+.link:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+.link:focus-visible::after {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+.arrow {
+  transition: translate var(--t-med) var(--ease-out);
+}
+.card:hover .arrow {
+  translate: 2px -2px;
+}
+
+@media (min-width: 640px) {
+  .confetti span {
+    top: calc(var(--y) * 11px);
+  }
+  .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--s-4);
+  }
+  .card {
+    padding: var(--s-6) var(--s-4);
+  }
+  .ribbon {
+    font-size: 0.75rem;
+  }
+}
+@media (min-width: 1080px) {
+  .confetti .low {
+    display: block;
+  }
+  .grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .grid > li {
+    grid-column: auto;
+  }
+  .card {
+    padding-inline: var(--s-3);
+  }
+  .name {
+    font-size: 1.3125rem;
+  }
+}
+@media (max-width: 639px) {
+  .grid > li:nth-child(5) {
+    grid-column: 2 / span 2;
+  }
+}
+@media (min-width: 640px) and (max-width: 1079px) {
+  .grid > li:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+}

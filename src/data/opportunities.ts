@@ -31,30 +31,5 @@ export type AwardCategory = {
   tile: AwardTile;
 };
 
-export const OPPORTUNITIES: Opportunity[] = [
-  {
-    id: "builders-choice-awards-26",
-    title: "The Builders Choice Awards '26",
-    kind: "Award",
-    organizer: "Mobile Builders",
-    summary:
-      "Spotlighting the builders, engineers and creators who elevate the mobile industry through their code, products and community spirit.",
-    eligibility: "Nominations are open exclusively to members of the Mobile Builders Hub.",
-    deadline: null,
-    cta: {
-      label: "Nominate a builder",
-      url: "https://docs.google.com/forms/d/1cC7PssWWWLIBTHxQ-sCLgWS-BXFpNa_ubS-FMD_nL00/viewform",
-    },
-    emblem: { ring: "Builders Choice Awards · Mobile Builders · ", center: "’26" },
-    categories: {
-      heading: "Builder’s Choice Awards · 2026",
-      items: [
-        { name: "Mobile Builder of the Year", emblem: "awards/01-structured-summit.svg", tile: "forest" },
-        { name: "Community Champion", emblem: "awards/02-interlocking-rings.svg", tile: "sage" },
-        { name: "Open Source Contributor", emblem: "awards/03-open-module-grid.svg", tile: "lavender" },
-        { name: "Indie Hacker / Solo Founder", emblem: "awards/04-standalone-tower.svg", tile: "peach" },
-        { name: "Rising Star in Mobile", emblem: "awards/05-rising-spark.svg", tile: "charcoal" },
-      ],
-    },
-  },
-];
+// The Builders Choice Awards '26 have ended; their winners are in awards.ts.
+export const OPPORTUNITIES: Opportunity[] = [];

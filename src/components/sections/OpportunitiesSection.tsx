@@ -1,5 +1,7 @@
+import { AWARD_RESULTS } from "../../data/awards";
 import { OPPORTUNITIES, type Opportunity } from "../../data/opportunities";
 import { AwardCategories } from "./AwardCategories";
+import { AwardWinners } from "./AwardWinners";
 import { ButtonLink } from "../ui/Button";
 import { JoinLink } from "../ui/JoinLink";
 import { SectionHeader } from "../ui/SectionHeader";
@@ -30,7 +32,9 @@ export function OpportunitiesSection() {
           intro="Hackathons, awards and open calls we think mobile builders should know about."
         />
 
-        {open.length > 0 ? (
+        {AWARD_RESULTS && <AwardWinners results={AWARD_RESULTS} />}
+
+        {open.length > 0 && (
           <ul role="list" className={styles.list}>
             {open.map((o) => (
               <li key={o.id}>
@@ -41,7 +45,10 @@ export function OpportunitiesSection() {
               </li>
             ))}
           </ul>
-        ) : (
+        )}
+
+        {/* Only when the section would otherwise be blank. */}
+        {open.length === 0 && !AWARD_RESULTS && (
           <div className={styles.empty} data-reveal>
             <p>
               Nothing open right now. New hackathons, awards and calls are announced in the community first.

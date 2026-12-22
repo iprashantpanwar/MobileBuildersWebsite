@@ -96,9 +96,9 @@ export function PrivacyPage() {
             </p>
             <h3>The Builders Choice Awards '26</h3>
             <p>
-              The nomination form asks for the nominee's name and public profile links (such as LinkedIn, GitHub, X
-              or a portfolio), the award category, why they deserve it, a relevant project link, optional comments,
-              whether it's a self-nomination, and the email the nominator uses in the community. We use these
+              Nominations for 2026 have closed. The nomination form asked for the nominee's name and public profile links (such as LinkedIn, GitHub, X
+              or a portfolio), the award category, why they deserved it, a relevant project link, optional comments,
+              whether it was a self-nomination, and the email the nominator uses in the community. We used these
               answers to check eligibility, choose winners and contact nominees.
             </p>
           </Section>
@@ -109,8 +109,8 @@ export function PrivacyPage() {
               having heard from you. We only ask for information that is already public and professional.
             </p>
             <p>
-              We may publish nominees' and winners' names, categories, public profile links and project links on
-              this site and our channels. We never publish the nominator's email, their comments or whether a
+              We may publish nominees' and winners' names, roles, photos, categories, public profile links and
+              project links on this site and our channels. We never publish the nominator's email, their comments or whether a
               nomination was a self-nomination. If you'd rather not be listed, or want your nomination removed,
               contact us at {contact} and we'll take it down.
             </p>

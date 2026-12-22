@@ -173,3 +173,8 @@
     width: min(260px, 80%);
   }
 }
+
+/* Whatever is open follows the winners showcase. */
+section + .list {
+  margin-top: var(--s-6);
+}

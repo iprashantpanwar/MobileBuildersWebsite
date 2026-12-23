@@ -5,7 +5,8 @@
 //   node scripts/syncLuma.ts past       # adds new past technical sessions to src/data/luma/past.json
 //
 // Past sessions are only ever added, never rewritten, so a recording link filled in by hand
-// survives every later sync. Sessions already written by hand in src/data/events.ts are skipped.
+// survives every later sync. Sessions already written by hand in src/data/events.ts are skipped,
+// and events listed in src/data/luma/hidden.json never come back.
 
 import { readFile, writeFile } from "node:fs/promises";
 import { siteConfig } from "../src/config/siteConfig.ts";
@@ -15,6 +16,7 @@ import { fetchLumaEvents } from "./lumaIcal.ts";
 const DATA_DIR = new URL("../src/data/luma/", import.meta.url);
 const UPCOMING_FILE = new URL("upcoming.json", DATA_DIR);
 const PAST_FILE = new URL("past.json", DATA_DIR);
+const HIDDEN_FILE = new URL("hidden.json", DATA_DIR);
 
 /** Comparable form of a title: Luma's titles are sometimes a shortened version of ours. */
 const normalize = (title: string) => title.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -81,7 +83,9 @@ if (!icalUrl) {
   process.exit(1);
 }
 
-const all = await fetchLumaEvents(icalUrl);
+// Events taken off the site by hand. Read strictly: a broken file should fail the sync, not bring them back.
+const hidden = new Set((JSON.parse(await readFile(HIDDEN_FILE, "utf8")) as { id: string }[]).map((e) => e.id));
+const all = (await fetchLumaEvents(icalUrl)).filter((e) => !hidden.has(e.id));
 // SYNC_NOW (an ISO date) pretends the sync runs at another time, to preview or backfill.
 const now = process.env.SYNC_NOW ? Date.parse(process.env.SYNC_NOW) : Date.now();
 await (mode === "upcoming" ? syncUpcoming(all, now) : syncPast(all, now));

@@ -61,6 +61,9 @@ npm run sync:past
 published". Once the video is on YouTube, put its link in that entry's `recordingUrl` in `src/data/luma/past.json`.
 Later syncs only add new sessions and never rewrite existing ones, so the link stays.
 
+**Removing a session.** Delete its entry from `past.json` (and `upcoming.json`), and add its `id` and `title` to
+`src/data/luma/hidden.json`. Without that, the next sync adds it back.
+
 **What gets synced**
 
 - Past sessions only include **Technical Sessions**, because those are the ones that get recorded. Community events,

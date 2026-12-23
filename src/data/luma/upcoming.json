@@ -1,20 +1,5 @@
 [
   {
-    "id": "luma-evt-i1bRgDjqWUVyVkU",
-    "title": "Mobile Builders Hub X Lovable: Build Your Best Year",
-    "kind": "Technical Session",
-    "startsAt": "2026-12-18T16:00:00.000Z",
-    "durationMinutes": 120,
-    "speakers": [],
-    "hostedBy": [
-      "Prashant Panwar",
-      "Selen Demir"
-    ],
-    "description": "",
-    "topics": [],
-    "registrationUrl": "https://luma.com/d4us9a5d"
-  },
-  {
     "id": "luma-evt-649qPUfHXh33Awf",
     "title": "RemoteCompose: From Static SDUI to 60fps Animations Over the Wire",
     "kind": "Technical Session",

@@ -32,6 +32,22 @@
     "registrationUrl": "https://luma.com/sxa0wvzf"
   },
   {
+    "id": "luma-evt-9OGn281OryRjrBn",
+    "title": "One CLI, Five Targets: Building Kotlin Multiplatform with the Kotlin Toolchain 0.13",
+    "kind": "Technical Session",
+    "startsAt": "2027-01-29T15:00:00.000Z",
+    "durationMinutes": 60,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar"
+    ],
+    "description": "",
+    "topics": [
+      "Kotlin Multiplatform"
+    ],
+    "registrationUrl": "https://luma.com/q2blshnz"
+  },
+  {
     "id": "luma-evt-JesgU3x3kndoIBL",
     "title": "Builders Connect",
     "kind": "Community Event",
@@ -44,6 +60,41 @@
     "description": "",
     "topics": [],
     "registrationUrl": "https://luma.com/o5rcmspw"
+  },
+  {
+    "id": "luma-evt-dJW4sxKDQsClOSA",
+    "title": "The real cost of \"Better\" architecture: When to migrate and when to leave it alone",
+    "kind": "Technical Session",
+    "startsAt": "2027-02-12T17:00:00.000Z",
+    "durationMinutes": 60,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar"
+    ],
+    "description": "",
+    "topics": [
+      "Architecture"
+    ],
+    "registrationUrl": "https://luma.com/3suqww07"
+  },
+  {
+    "id": "luma-evt-gp79nsglDFbYZH3",
+    "title": "Beyond Android & iOS: Engineering a Cross-Platform Short-Video Experience with Kotlin Multiplatform",
+    "kind": "Technical Session",
+    "startsAt": "2027-02-19T16:00:00.000Z",
+    "durationMinutes": 60,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar"
+    ],
+    "description": "",
+    "topics": [
+      "Kotlin Multiplatform",
+      "Cross-platform",
+      "Android",
+      "iOS"
+    ],
+    "registrationUrl": "https://luma.com/1k6nieko"
   },
   {
     "id": "luma-evt-f0ewPKay7SxAGmt",
@@ -63,10 +114,24 @@
     "registrationUrl": "https://luma.com/p632vas0"
   },
   {
-    "id": "luma-evt-dJW4sxKDQsClOSA",
-    "title": "The real cost of \"Better\" architecture: When to migrate and when to leave it alone",
+    "id": "luma-evt-xDF2qqvxrQB9yB2",
+    "title": "Builders Connect",
+    "kind": "Community Event",
+    "startsAt": "2027-03-26T16:00:00.000Z",
+    "durationMinutes": 90,
+    "speakers": [],
+    "hostedBy": [
+      "Prashant Panwar"
+    ],
+    "description": "",
+    "topics": [],
+    "registrationUrl": "https://luma.com/l4yryd0j"
+  },
+  {
+    "id": "luma-evt-X01fLlkj4c0QEOr",
+    "title": "Adaptive Design: Android UIs for Tablets, Foldables and Chromebooks",
     "kind": "Technical Session",
-    "startsAt": "2027-03-05T17:00:00.000Z",
+    "startsAt": "2027-04-02T16:00:00.000Z",
     "durationMinutes": 60,
     "speakers": [],
     "hostedBy": [
@@ -74,8 +139,8 @@
     ],
     "description": "",
     "topics": [
-      "Architecture"
+      "Android"
     ],
-    "registrationUrl": "https://luma.com/3suqww07"
+    "registrationUrl": "https://luma.com/hjt41gjw"
   }
 ]
